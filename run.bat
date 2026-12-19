@@ -1,0 +1,2 @@
+venv\Scripts\activate
+python digit_recognition.py

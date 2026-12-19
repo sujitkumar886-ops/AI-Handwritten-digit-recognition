@@ -1,0 +1,9 @@
+{
+    "accuracy": 99.17,
+    "loss": 0.0239,
+    "precision": 99.17,
+    "recall": 99.16,
+    "f1_score": 99.16,
+    "model_name": "DigitAI Advanced CNN",
+    "dataset": "MNIST"
+}
